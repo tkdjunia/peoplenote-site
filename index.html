@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeopleNote - 顧客メモ帳</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+            background: linear-gradient(135deg, #7C3AED 0%, #2563EB 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .icon { font-size: 80px; margin-bottom: 20px; }
+        h1 { font-size: 36px; margin-bottom: 8px; }
+        .subtitle { font-size: 18px; opacity: 0.8; margin-bottom: 40px; }
+        .links { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .links a {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        .links a.primary { background: white; color: #7C3AED; }
+        .links a.secondary { background: rgba(255,255,255,0.15); color: white; border: 1px solid rgba(255,255,255,0.3); }
+        .links a:hover { opacity: 0.9; transform: translateY(-1px); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">👥</div>
+        <h1>PeopleNote</h1>
+        <p class="subtitle">お客様の顔と名前を忘れない顧客メモ帳</p>
+        <div class="links">
+            <a href="support.html" class="primary">サポート</a>
+            <a href="privacy-policy.html" class="secondary">プライバシーポリシー</a>
+        </div>
+    </div>
+</body>
+</html>
